@@ -1,0 +1,15 @@
+<html>
+    <head>
+    </head>
+    {% include 'menu.html' %}
+    <body>
+        <h1>Welcome to the Home Page</h1>
+        {% if username %}
+            <p>User name: {{ username }}</p>
+            <p><a href="/logout/">Logout</a></p>
+        {% else %}
+            <p>No user name found. Please go to the login page.</p>
+        {% endif %}
+        
+    </body>
+</html>
